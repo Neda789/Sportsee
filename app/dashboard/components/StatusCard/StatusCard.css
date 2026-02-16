@@ -1,0 +1,32 @@
+.status-card {
+  background: white;
+  border-radius: 20px; /* Aligné sur tes calories-card */
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  width: 100%;
+}
+
+.status-label {
+  color: #64748b; /* Ton color: #64748b existant */
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+.status-content {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.status-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.status-unit {
+  font-size: 1rem;
+  opacity: 0.6;
+}

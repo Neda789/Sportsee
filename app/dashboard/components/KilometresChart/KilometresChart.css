@@ -1,0 +1,88 @@
+.kilometres-card {
+  width: 400px;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.kilometres-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+.kilometres-average {
+  color: #0020ff;
+  font-size: 32px;
+  margin: 0;
+  font-weight: bold;
+}
+
+.kilometres-subtitle {
+  color: #888;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+/* NAV - Style mis à jour pour correspondre à la photo */
+.kilometres-nav {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* Espace entre les boutons et la date */
+}
+
+.nav-btn {
+  background: none;
+  border: 1px solid #e0e0e0; /* Cercle autour de la flèche */
+  cursor: pointer;
+  font-size: 16px;
+  color: #666;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.nav-btn:hover {
+  background-color: #f5f5f5;
+  border-color: #ccc;
+}
+
+.nav-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* CHART */
+.kilometres-chart {
+  width: 100%;
+  height: 300px;
+}
+
+/* LEGEND */
+.kilometres-legend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #B2B9FF;
+}
+
+.legend-label {
+  color: #666;
+  font-size: 14px;
+}

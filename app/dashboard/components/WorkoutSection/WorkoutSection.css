@@ -1,0 +1,52 @@
+.workout-generator-section {
+  width: 100%;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+
+.container-white-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 60px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.icon-blue {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.btn-main {
+  background: #3b31ff;
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.input-field {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  display: block;
+  margin: 20px auto;
+}
+
+.exercise-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid #f0f0f0;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  text-align: left;
+}

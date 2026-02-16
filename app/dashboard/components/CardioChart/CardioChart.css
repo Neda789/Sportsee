@@ -1,0 +1,97 @@
+/* CardioChart.css */
+
+.cardio-card {
+  width: 100%;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.cardio-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+.cardio-value {
+  color: #ff3b1d; /* Rouge pour le cardio */
+  font-size: 32px;
+  margin: 0;
+  font-weight: bold;
+}
+
+.cardio-subtitle {
+  color: #888;
+  font-size: 16px;
+  margin-top: 4px;
+}
+
+/* NAV - Style corrigé pour avoir les cercles de la photo */
+.cardio-nav {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* Espace entre les éléments */
+}
+
+.nav-btn {
+  background: transparent;
+  border: 1px solid #eee; /* Le cercle est ici ! */
+  cursor: pointer;
+  font-size: 16px;
+  color: #666;
+  width: 32px;  /* Largeur fixe pour faire un rond */
+  height: 32px; /* Hauteur fixe pour faire un rond */
+  border-radius: 50%; /* Rend le bouton rond */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.nav-btn:hover {
+  background-color: #f9f9f9;
+  border-color: #ddd;
+}
+
+.nav-label {
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+  min-width: 110px; /* Évite que les boutons bougent selon le texte */
+  text-align: center;
+}
+
+/* CHART */
+.cardio-chart {
+  width: 100%;
+  height: 300px;
+}
+
+/* LEGENDA */
+.cardio-legend {
+  display: flex;
+  gap: 24px;
+  margin-top: 25px;
+  padding-left: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.legend-label {
+  color: #666;
+  font-size: 14px;
+}
