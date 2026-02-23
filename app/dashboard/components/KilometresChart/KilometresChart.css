@@ -1,8 +1,9 @@
 .kilometres-card {
-  width: 400px;
+  width: 450px;
+  height: 470px;
   padding: 24px;
   background: #ffffff;
-  border-radius: 20px;
+  border-radius: 10px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
   font-family: Arial, sans-serif;
 }
@@ -17,7 +18,8 @@
 
 .kilometres-average {
   color: #0020ff;
-  font-size: 32px;
+  font-size: 22px;
+  font-family: 'Inter', sans-serif;
   margin: 0;
   font-weight: bold;
 }
@@ -27,17 +29,37 @@
   font-size: 14px;
   margin-top: 4px;
 }
+/* TOOLTIP */
+.custom-tooltip {
+  background: #000;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 14px;
+  font-size: 13px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
 
+.tooltip-date {
+  margin: 0;
+  opacity: 0.7;
+  font-size: 12px;
+}
+
+.tooltip-value {
+  margin: 6px 0 0 0;
+  font-weight: 600;
+  font-size: 16px;
+}
 /* NAV - Style mis à jour pour correspondre à la photo */
 .kilometres-nav {
   display: flex;
   align-items: center;
-  gap: 15px; /* Espace entre les boutons et la date */
+  gap: 15px; 
 }
 
 .nav-btn {
   background: none;
-  border: 1px solid #e0e0e0; /* Cercle autour de la flèche */
+  border: 1px solid #e0e0e0; 
   cursor: pointer;
   font-size: 16px;
   color: #666;
@@ -51,12 +73,12 @@
 }
 
 .nav-btn:hover {
-  background-color: #f5f5f5;
-  border-color: #ccc;
+  background-color: #5465F7;
+  border-color: #0B23F4;
 }
 
 .nav-label {
-  font-size: 14px;
+  font-size: 12px;
   font-weight: 500;
   color: #333;
 }

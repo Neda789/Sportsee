@@ -1,6 +1,6 @@
 // app/layout.jsx
 import { Geist, Geist_Mono } from "next/font/google";
-import { AuthProvider } from "../context/AuthContext"; 
+import { AuthProvider } from "../context/AuthContext";
 import { AppProvider } from "../context/AppContext";
 import "./globals.css";
 
@@ -17,11 +17,11 @@ const geistMono = Geist_Mono({
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+      >
         <AuthProvider>
-          <AppProvider>
-            {children}
-          </AppProvider>
+          <AppProvider>{children}</AppProvider>
         </AuthProvider>
       </body>
     </html>

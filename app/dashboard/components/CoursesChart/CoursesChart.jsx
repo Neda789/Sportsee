@@ -6,15 +6,14 @@ import { PieChart, Pie, Cell, ResponsiveContainer } from "recharts";
 import "./CoursesChart.css";
 
 const CoursesChart = ({ count = 0, goal = 0 }) => {
-  // Assurez-vous que les valeurs sont positives
   const completed = Math.max(count, 0);
   const remaining = Math.max(goal - completed, 0);
-  // Préparez les données pour le graphique
+
   const dataProgress = [
     { name: "réalisées", value: completed, color: "#0020FF" },
     { name: "restants", value: remaining, color: "#B2B9FF" },
   ];
-  // Gérer le cas où l'objectif est atteint ou dépassé
+
   return (
     <div className="courses-card">
       {/* HEADER */}
@@ -51,7 +50,6 @@ const CoursesChart = ({ count = 0, goal = 0 }) => {
           </PieChart>
         </ResponsiveContainer>
 
-        {/* Label réalisées */}
         <div className="label-completed">
           <span className="dot completed-dot"></span>
           <span>
@@ -59,7 +57,6 @@ const CoursesChart = ({ count = 0, goal = 0 }) => {
           </span>
         </div>
 
-        {/* Label restants */}
         {remaining > 0 && (
           <div className="label-remaining">
             <span className="dot remaining-dot"></span>
@@ -72,5 +69,5 @@ const CoursesChart = ({ count = 0, goal = 0 }) => {
     </div>
   );
 };
-// Export du composant
+
 export default CoursesChart;

@@ -11,6 +11,7 @@ export const mockUsers = [
       height: 168,
       weight: 62,
       profilePicture: "/images/sophie.jpg",
+      createdAt: "2025-01-01",
     },
     weeklyGoal: 5,
     runningData: [
@@ -77,6 +78,7 @@ export const mockUsers = [
       height: 165,
       weight: 58,
       profilePicture: "/images/emma.jpg",
+      createdAt: "2025-01-01",
     },
     weeklyGoal: 4,
     runningData: [

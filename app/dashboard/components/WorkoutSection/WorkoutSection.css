@@ -1,52 +1,133 @@
 .workout-generator-section {
   width: 100%;
-  padding: 20px 0;
-  margin-top: 40px;
+  padding: 40px 0;
 }
 
 .container-white-card {
   background: #ffffff;
-  border-radius: 20px;
-  padding: 60px;
+  border-radius: 10px;
+  padding: 50px;
+  max-width: 900px;
+  margin: 0 auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
   text-align: center;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-  max-width: 1100px;
+}
+
+.step-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 530px;
   margin: 0 auto;
 }
 
-.icon-blue {
-  font-size: 50px;
-  margin-bottom: 20px;
+.step-icon {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 25px;
+  object-fit: contain;
+}
+
+.input-label-container {
+  width: 305px;
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.input-label-container label {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  margin-left: 5px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 1rem;
+  margin-top: 5px;
+  outline: none;
+}
+
+/* NAVIGATION */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  margin-top: 15px;
+  margin-left: 25px;
 }
 
 .btn-main {
   background: #3b31ff;
   color: white;
   border: none;
-  padding: 15px 40px;
+  padding: 15px;
   border-radius: 10px;
-  font-size: 16px;
+  font-weight: 600;
   cursor: pointer;
+  flex: 1;
+   max-width: 270px;
+   width: 200px;
+   
+}
+.btn-main-small{
+   background: #3b31ff;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  flex: 1;
+  max-width: 200px;
+  
+}
+.btn-back {
+  background: white;
+  border: 1px solid #e2e8f0;
+  color: #64748b;
+  width: 50px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+.input-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #707070;
+  letter-spacing: 0.3px;
+  margin-left: -500px;
+  margin-top: 60px;
+  font-family: 'Inter', sans-serif;
+}
+.description3{
+  max-width: 900px;
+}
+.ex-details{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
   margin-top: 20px;
 }
+/* REST OF THE CSS (Planning) */
+.plan-header-title { text-align: center; margin-bottom: 30px; }
+.plan-header-title h2 { font-size: 1.5rem; font-weight: 700; margin-bottom: 5px; }
+.plan-header-title p { color: #64748b; font-size: 0.9rem; }
 
-.input-field {
-  width: 100%;
-  max-width: 400px;
-  padding: 12px;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  display: block;
-  margin: 20px auto;
-}
+.week-accordion { border: 1px solid #f1f5f9; border-radius: 12px; margin-bottom: 15px; overflow: hidden; text-align: left; }
+.week-header { padding: 20px; display: flex; justify-content: space-between; align-items: center; cursor: pointer; background: #fff; font-weight: 700; }
+.toggle-icon { width: 24px; height: 24px; border-radius: 50%; background: #f0f3ff; color: #3b31ff; border: none; display: flex; align-items: center; justify-content: center; }
 
-.exercise-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 15px;
-  border: 1px solid #f0f0f0;
-  border-radius: 12px;
-  margin-bottom: 10px;
-  text-align: left;
-}
+.exercise-card { background: white; border: 1px solid #e2e8f0; border-radius: 12px; padding: 20px; margin: 0 20px 15px 20px; display: flex; justify-content: space-between; align-items: center; }
+.ex-day { font-size: 0.75rem; font-weight: 700; color: #333; display: block; text-transform: uppercase; }
+.ex-name { margin: 0; font-size: 1rem; color: #0f172a; }
+.ex-desc { margin: 4px 0 0 0; font-size: 0.85rem; color: #94a3b8; }
+.ex-duration-badge { background: #F2F3FF; padding: 6px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; color: #0f172a; border: 1px solid #e2e8f0; }
+
+.plan-actions { display: flex; gap: 15px; justify-content: center; margin-top: 30px; }
+.btn-download { background: #3b31ff; color: white; border: none; padding: 20px 30px; border-radius: 8px; font-weight: 600; cursor: pointer; flex: 1; max-width: 200px;}
+.btn-regenerate { background: #3b31ff; color: white; border: none; padding: 20px 30px; border-radius: 8px; font-weight: 600; cursor: pointer; flex: 1;max-width: 350px; }
+

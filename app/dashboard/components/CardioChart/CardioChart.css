@@ -1,12 +1,13 @@
-/* CardioChart.css */
-
 .cardio-card {
-  width: 100%;
+  width: 600px;
+  height: 470px;
   padding: 24px;
   background: #ffffff;
-  border-radius: 20px;
+  border-radius: 10px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
   font-family: Arial, sans-serif;
+  position: relative;
+  z-index: 10;
 }
 
 /* HEADER */
@@ -18,50 +19,51 @@
 }
 
 .cardio-value {
-  color: #ff3b1d; /* Rouge pour le cardio */
-  font-size: 32px;
+  color: #ff3b1d;
+  font-size: 22px;
+  font-family: "Inter", sans-serif;
   margin: 0;
   font-weight: bold;
 }
 
 .cardio-subtitle {
   color: #888;
-  font-size: 16px;
+  font-size: 14px;
   margin-top: 4px;
 }
 
-/* NAV - Style corrigé pour avoir les cercles de la photo */
+/* NAVIGATION */
 .cardio-nav {
   display: flex;
   align-items: center;
-  gap: 15px; /* Espace entre les éléments */
+  gap: 15px;
 }
 
-.nav-btn {
+.cardio-nav-btn {
   background: transparent;
-  border: 1px solid #eee; /* Le cercle est ici ! */
+  border: 1px solid #eee;
   cursor: pointer;
   font-size: 16px;
   color: #666;
-  width: 32px;  /* Largeur fixe pour faire un rond */
-  height: 32px; /* Hauteur fixe pour faire un rond */
-  border-radius: 50%; /* Rend le bouton rond */
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   transition: all 0.2s ease;
 }
 
-.nav-btn:hover {
-  background-color: #f9f9f9;
-  border-color: #ddd;
+.cardio-nav-btn:hover {
+  background-color: #5465F7;
+  border-color: #0B23F4;
 }
 
-.nav-label {
+.cardio-nav-label {
   font-size: 14px;
-  color: #333;
   font-weight: 500;
-  min-width: 110px; /* Évite que les boutons bougent selon le texte */
+  color: #333;
+  min-width: 110px;
   text-align: center;
 }
 
@@ -71,27 +73,124 @@
   height: 300px;
 }
 
-/* LEGENDA */
+/* LEGEND */
 .cardio-legend {
   display: flex;
   gap: 24px;
   margin-top: 25px;
-  padding-left: 10px;
 }
 
-.legend-item {
+.cardio-legend-item {
   display: flex;
   align-items: center;
   gap: 8px;
 }
 
-.legend-dot {
+.cardio-legend-dot {
   width: 10px;
   height: 10px;
   border-radius: 50%;
 }
 
-.legend-label {
+.cardio-legend-label {
   color: #666;
   font-size: 14px;
+}
+
+.km-card {
+  width: 450px;
+  height: 470px;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  font-family: Arial, sans-serif;
+  position: relative;
+  z-index: 5;
+}
+
+/* HEADER */
+.km-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+.km-average {
+  color: #0020ff;
+  font-size: 32px;
+  margin: 0;
+  font-weight: bold;
+}
+
+.km-subtitle {
+  color: #888;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+/* NAVIGATION */
+.km-nav {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.km-nav-btn {
+  background: transparent;
+  border: 1px solid #eee;
+  cursor: pointer;
+  font-size: 16px;
+  color: #666;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.km-nav-btn:hover {
+  background-color: #f5f5f5;
+  border-color: #ccc;
+}
+
+.km-nav-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  min-width: 110px;
+  text-align: center;
+}
+
+/* CHART */
+.km-chart {
+  width: 100%;
+  height: 300px;
+}
+
+/* LEGEND */
+.km-legend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.km-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #b2b9ff;
+}
+
+.km-legend-label {
+  color: #666;
+  font-size: 14px;
+}
+
+.cardio-container {
+  margin-left: 90px;
 }

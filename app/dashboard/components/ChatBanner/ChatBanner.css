@@ -1,16 +1,14 @@
-/* --- BANNIÈRE DE BASE (Ton style original) --- */
 .chat-banner-container {
     display: flex;
     align-items: center;
     justify-content: space-between;
     background-color: #ffffff;
     border-radius: 12px;
-    padding: 24px 32px;
+    padding: 24px 50px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
     border: 1px solid #f0f0f5;
-    width: 1000px;
     margin: 20px auto;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Inter', sans-serif;
 }
 
 .chat-banner-left {
@@ -29,9 +27,9 @@
     background-color: #0b21f3;
     color: white;
     border: none;
-    border-radius: 8px;
-    padding: 12px 24px;
-    font-weight: 600;
+    border-radius: 10px;
+    padding: 20px 24px;
+    width: 280px;
     cursor: pointer;
     transition: background-color 0.2s ease;
     white-space: nowrap;
@@ -41,15 +39,13 @@
     background-color: #0819c7;
 }
 
-/* --- MODALE STYLE "CHAT PHOTO" (Nouveau) --- */
-
 .chat-modal-overlay {
     position: fixed;
     top: 0;
     left: 0;
     width: 100vw;
     height: 100vh;
-    background: #ffffff; /* Fond blanc plein écran comme sur la photo */
+    background: #ffffff;
     z-index: 1000;
     display: flex;
     justify-content: center;
@@ -65,7 +61,6 @@
     padding: 20px 40px;
 }
 
-/* Header de la modale */
 .chat-modal-header {
     display: flex;
     justify-content: flex-end;
@@ -80,7 +75,6 @@
     font-size: 14px;
 }
 
-/* Zone centrale des messages */
 .chat-content {
     flex: 1;
     overflow-y: auto;
@@ -90,7 +84,7 @@
 }
 
 .empty-chat-state h1 {
-    color: #2F54EB; /* Bleu spécifique de la photo 402 */
+    color: #2F54EB;
     text-align: center;
     font-size: 24px;
     margin-top: 100px;
@@ -102,11 +96,19 @@
 .message-wrapper {
     display: flex;
     margin-bottom: 24px;
-    align-items: flex-start;
+    /* Aligne l'avatar en bas du texte */
+    align-items: flex-end; 
+}
+
+.message-wrapper.ai {
+    width: 700px;
+    flex-direction: row;
+    margin-left: 50px;
 }
 
 .message-wrapper.user {
-    flex-direction: row-reverse; /* Message utilisateur à droite */
+    flex-direction: row-reverse;
+    margin-right: 50px;
 }
 
 .message-bubble {
@@ -122,20 +124,36 @@
     background-color: #FEECEB; 
     color: #333;
     margin-right: 12px;
+    border-bottom-right-radius: 4px; /* Pointe vers l'avatar en bas */
 }
 
 /* Bulle IA (Gris clair) */
 .ai .message-bubble {
-    background-color: #F2F2F2;
+    background-color: #E7E7E7;
     color: #333;
     margin-left: 12px;
+    border-bottom-left-radius: 4px; /* Pointe vers l'avatar en bas */
+}
+.empty-chat-state{
+    margin-top: -90px;
+}
+.user-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.user-avatar img {
+    object-fit: cover;  
 }
 
 /* Petit avatar AI cercle rouge */
 .ai-avatar {
-    width: 32px;
-    height: 32px;
-    background-color: #D6452E; /* Rouge cardio */
+    width: 35px;
+    height: 35px;
+    background-color: #D6452E;
     color: white;
     border-radius: 50%;
     display: flex;
@@ -144,6 +162,7 @@
     font-size: 10px;
     font-weight: bold;
     flex-shrink: 0;
+    z-index: 9999; 
 }
 
 /* --- FOOTER (Input et Suggestions) --- */
@@ -155,12 +174,17 @@
     gap: 15px;
 }
 
+.input-box-wrapper > img {
+    margin-top: 8px;
+}
+
 /* La barre de saisie */
 .input-box-wrapper {
     width: 100%;
-    max-width: 750px;
+    max-width: 800px;
+    height: 120px;
     display: flex;
-    align-items: center;
+    align-items: start;
     background: #fff;
     border: 1px solid #E8E8E8;
     border-radius: 12px;
@@ -184,6 +208,7 @@
     border-radius: 8px;
     cursor: pointer;
     font-weight: bold;
+    margin-top: 80px;
 }
 
 /* Suggestions en bas (Pills) */
@@ -203,6 +228,7 @@
     font-size: 13px;
     cursor: pointer;
     transition: background 0.2s;
+    height: 90px;
 }
 
 .suggestion-chip:hover {
@@ -211,9 +237,48 @@
 
 /* Scrollbar discrète */
 .chat-content::-webkit-scrollbar {
-    width: 6px;
+   display: none;
 }
+
 .chat-content::-webkit-scrollbar-thumb {
-    background-color: #eee;
-    border-radius: 10px;
+    display: none;
+}
+
+/* --- ANIMATION DES POINTS DE CHARGEMENT --- */
+.ai-loading-dots {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 24px;
+}
+
+.ai-loading-dots span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #FCC1B6;
+    display: inline-block;
+    animation: chatbot-wave 1.4s infinite ease-in-out;
+}
+
+.ai-loading-dots span:nth-child(1) { animation-delay: 0s; }
+.ai-loading-dots span:nth-child(2) { animation-delay: 0.2s; }
+.ai-loading-dots span:nth-child(3) { animation-delay: 0.4s; }
+.ai-loading-dots span:nth-child(4) { animation-delay: 0.6s; }
+
+@keyframes chatbot-wave {
+    0%, 60%, 100% {
+        transform: translateY(0);
+        opacity: 0.6;
+    }
+    30% {
+        transform: translateY(-8px);
+        opacity: 1;
+    }
+}
+
+.ai .message-bubble.ai-loading-dots {
+    background-color: transparent;
+    padding: 12px 18px;
+    width: fit-content;
 }

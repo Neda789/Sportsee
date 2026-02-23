@@ -2,14 +2,13 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  
-  background-color: #f8f9ff;
+
+  background-color: #f2f3ff;
   width: 100%;
   box-sizing: border-box;
   padding-bottom: 80px;
 }
 
-/* LOGO STYLE */
 .header-logo {
   display: flex;
   align-items: center;
@@ -18,13 +17,9 @@
 }
 
 .logo-img {
-  width: 100px;
-  height: auto; /* proporcionalno */
+  height: auto;
 }
 
-
-
-/* NAVIGATION CAPSULE */
 .header-nav-container {
   background-color: #ffffff;
   padding: 12px 40px;
@@ -41,32 +36,38 @@
   gap: 30px;
 }
 
-/* Style des liens Link (qui génèrent des balises <a>) */
 .header-nav-list li a {
   text-decoration: none;
-  color: #333;
+  color: #111111;
   font-size: 15px;
   font-weight: 500;
   transition: opacity 0.2s;
 }
 
-.header-nav-list li a:hover {
-  opacity: 0.7;
-}
-
-/* LE SÉPARATEUR VERTICAL | */
 .nav-separator {
   width: 1.5px;
   height: 20px;
-  background-color: #d1d5ff; /* Bleu très clair pour le trait */
+  background-color: #d1d5ff;
   margin: 0 5px;
 }
 
-/* BOUTON SE DÉCONNECTER */
 .logout-btn {
   color: #0020ff !important;
 }
 
+.header-nav-list li a.active-link,
+.coach-btn.active-link {
+  color: #0b23f4 !important;
+  font-weight: 400;
+}
+
+.header-nav-list li a,
+.coach-btn {
+  transition: color 0.3s ease;
+}
+.coach-btn {
+  font-size: 15px;
+}
 /* RESPONSIVE */
 @media (max-width: 950px) {
   .main-header {
